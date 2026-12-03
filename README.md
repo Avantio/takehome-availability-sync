@@ -6,6 +6,12 @@ Thank you for taking part in Avantio's selection process. This exercise is desig
 
 At Avantio we work with coding agents every day (Claude Code, Cursor, Copilot or similar). In this exercise their use is **not just allowed: it is expected**. Work the way you would on a normal day. What we want to evaluate is how you direct the AI, what you decide to delegate and how you validate the result, not whether you can write the code unaided.
 
+Working code and green tests are not what we measure: a coding agent produces both on its own. We assess the decisions you add on top: what you accepted, what you pushed back on and why. Treat the AI's output as a pull request from a fast colleague that you have to approve before it lands.
+
+We can only evaluate what we see in the repository, and we read every line as yours: whoever typed it, the code should look like you wrote it yourself. Be mindful of AI slop, meaning code that works but that you would never have written or approved on your own.
+
+The setup you work with is part of what we evaluate. Commit it to the repository (agent instructions such as `CLAUDE.md` or `AGENTS.md`, skills, subagents, commands, hooks), even if you normally keep it in your global configuration.
+
 ## Context
 
 Avantio is a platform for vacation-rental property managers. When a manager changes the availability or price of an accommodation for a set of dates, that change must propagate to the external portals where the accommodation is listed (Booking, Airbnb, etc.).
@@ -60,10 +66,12 @@ All three are mandatory and weigh as much as the code in the evaluation:
 
 2. **Code** with tests, in the `service/` folder of this same repository, with a commit history (not a single final commit).
 
-3. **`PROCESS.md`** — Half a page is enough. Tell us:
+3. **`PROCESS.md`** — Half a page is enough. **Write it yourself**, not with the AI: it is your own account of how you worked. Tell us:
    - What you delegated to the AI and what you did by hand, and why.
    - Where the AI got it wrong or proposed something you discarded, and how you noticed.
    - What you left out for lack of time and what you would do next.
+
+   Be concrete: a claim we can see in the commit history weighs more than one we cannot verify.
 
 ## Getting started
 
@@ -99,11 +107,11 @@ The portal keeps its state in memory: if you restart the container it goes back 
 |---|---|
 | Specification | Clarity, acceptance criteria, justified decisions |
 | Code quality | Design, tests with real value, maintainability; persistence and observability that actually work |
-| Use of AI | Concrete and honest process notes; consistency with the commit history |
+| Use of AI | Evidence that you steered the AI; the AI setup committed in the repository; concrete and honest process notes; consistency with the commit history |
 | Technical judgement | Reasoned trade-offs, bounded scope, what you left out and why |
 
 ## Submission
 
-When you are done, share the repository (public or with access for the user we indicate) by replying to the process email. In the next phase we will go through your solution with you and extend it together, live.
+When you are done, share the repository (public or with access for the user we indicate) by replying to the process email. In the next phase we will go through your solution with you and extend it together, live, partly without AI. Expect "why this and not X?" questions on any part of the repository: code you cannot explain counts against the submission, even if it works.
 
 Good luck!
